@@ -10959,6 +10959,20 @@ p.lead {
   list-style: none;
 }
 
+.icon-svg {
+  display: inline-block;
+  height: 1em;
+  width: auto;
+  overflow: visible;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
+.social-icons .social-icon .icon-svg {
+  display: block;
+  vertical-align: 0;
+}
+
 section.resume-section {
   display: flex;
   align-items: center;
