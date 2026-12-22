@@ -1,0 +1,271 @@
+doctype html
+html(lang='en')
+
+    head
+
+        meta(charset='utf-8')
+        meta(name='viewport', content='width=device-width, initial-scale=1, shrink-to-fit=no')
+        meta(name='description', content="Kevin Ying's personal website")
+        meta(name='author', content='Kevin Ying')
+
+        title Kevin Ying
+
+        link(rel='icon', href='assets/img/profile.jpg')
+
+        // Google fonts
+        link(href='https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700', rel='stylesheet', type='text/css')
+        link(href='https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i', rel='stylesheet', type='text/css')
+
+        // Core theme CSS (includes Bootstrap)
+        link(href='css/styles.css', rel='stylesheet')
+
+    body#page-top
+
+        // Navigation
+        nav#sideNav.navbar.navbar-expand-lg.navbar-dark.bg-primary.fixed-top
+            a.navbar-brand.js-scroll-trigger(href='#page-top')
+                span.d-block.d-lg-none Kevin Ying
+                span.d-none.d-lg-block
+                    img.img-fluid.img-profile.rounded-circle.mx-auto.mb-2(src='assets/img/profile.jpg', alt='Kevin Ying')
+            button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive', aria-controls='navbarResponsive', aria-expanded='false', aria-label='Toggle navigation')
+                span.navbar-toggler-icon
+            #navbarResponsive.collapse.navbar-collapse
+                ul.navbar-nav
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#about') About
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#projects') Projects
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#experience') Experience
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#education') Education
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#skills') Skills
+                    li.nav-item
+                        a.nav-link.js-scroll-trigger(href='#interests') Interests
+
+        // Page Content
+        .container-fluid.p-0
+
+            // About
+            section#about.resume-section
+                .resume-section-content
+                    h1.mb-0
+                        | Kevin 
+                        span.text-primary Ying
+                    .subheading.mb-5
+                        | Cornell University · Ithaca, NY 14850 · (240) 812-9538 · 
+                        a(href='mailto:kzy2@cornell.edu') kzy2@cornell.edu
+                    p.lead.mb-3
+                        | I am a junior at Cornell University pursuing a Bachelor of Science in electrical and computer engineering with minors in computer science and business graduating May 2020. I have recently signed an offer for a position in the summer of 2019, but am always interested in other opportunities utilizing my skills in embedded systems and/or electrical hardware design in the future.
+                    p.lead.mb-5
+                        | Feel free to contact me at my email address above or on LinkedIn for more information about any of my projects or experiences.
+                    .social-icons
+                        a.social-icon(href='Kevin_Ying_Resume.pdf', aria-label='Resume', title='Resume')
+                            svg.icon-svg(xmlns='http://www.w3.org/2000/svg', viewBox='0 0 384 512', aria-hidden='true', focusable='false', fill='currentColor')
+                                path(d='M369.9 97.9L286 14C277 5 264.8-.1 252.1-.1H48C21.5 0 0 21.5 0 48v416c0 26.5 21.5 48 48 48h288c26.5 0 48-21.5 48-48V131.9c0-12.7-5.1-25-14.1-34zM332.1 128H256V51.9l76.1 76.1zM48 464V48h160v104c0 13.3 10.7 24 24 24h104v288H48z')
+                        a.social-icon(href='https://linkedin.com/in/kevinzying', aria-label='LinkedIn')
+                            svg.icon-svg(xmlns='http://www.w3.org/2000/svg', viewBox='0 0 448 512', aria-hidden='true', focusable='false', fill='currentColor')
+                                path(d='M100.3 480H7.4V180.9h92.9V480zM53.8 140.1C24.1 140.1 0 115.5 0 85.8 0 56.1 24.1 32 53.8 32c29.7 0 53.8 24.1 53.8 53.8 0 29.7-24.1 54.3-53.8 54.3zM448 480h-92.7V334.4c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7V480h-92.8V180.9h89.1v40.8h1.3c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3V480z')
+                        a.social-icon(href='https://github.com/kevinzying', aria-label='GitHub')
+                            svg.icon-svg(xmlns='http://www.w3.org/2000/svg', viewBox='0 0 496 512', aria-hidden='true', focusable='false', fill='currentColor')
+                                path(d='M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z')
+                        a.social-icon(href='https://instagram.com/kevinzying', aria-label='Instagram')
+                            svg.icon-svg(xmlns='http://www.w3.org/2000/svg', viewBox='0 0 448 512', aria-hidden='true', focusable='false', fill='currentColor')
+                                path(d='M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z')
+
+            hr.m-0
+
+            // Projects
+            section#projects.resume-section
+                .resume-section-content
+                    h2.mb-5 Recent Projects
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Autonomous Maze-Exploring Robot
+                            .subheading.mb-3 ECE 3400
+                            p
+                                | I am currently working in a team of four to design and build a robot that is fully autonomous and capable of line following, wall-following, tone detection, and IR detection and avoidance of other robots. In addition, the robot is able to communicate with a base station using an RF transceiver to display the maze state to a display as we map it. We're currently working on adding tree-search exploration algorithms and integrating a camera and FPGA to detect visual treasures. Our robots were built with an Arduino Uno, a DE0-nano FPGA, custom 3D-printed components, and various sensors and servos.
+                            p
+                                | To see more, take a look at our 
+                                a(href='https://ece3400team28.github.io/website/') project page
+                                | .
+                        .flex-shrink-0
+                            span.text-primary Fall 2018
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 TFT Display Ball Video Game
+                            .subheading.mb-3 ECE 4760
+                            p
+                                | A group of three implemented a video game in which a player controls a paddle which moves back and forth across the bottom of the screen, attempting to catch balls with the paddle in order to prevent balls from reaching the bottom of the screen. The goal was to be able to animate as many balls simultaneously as possible, while modeling all of the collisions between balls and walls, playing sounds for when balls are caught or escape the screen, and maintaining at least 15 frames per second. In order to increase the number of balls we were able to animate, we minimized the amount of information updated on the TFT and utilized a DMA channel in order to play sound with as little load on our main processor as possible.
+                            p
+                                a(href='https://youtu.be/9LfJ1mDPImA') Here
+                                |  is a video of the game in action. Take a look at the lab report 
+                                a(href='documents/ECE4760Lab3Report.pdf') here.
+                        .flex-shrink-0
+                            span.text-primary Fall 2018
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Double-Balanced RF Mixer
+                            .subheading.mb-3 ECE 3150
+                            p
+                                | I created a combination of two Clapp oscillators and a double-balanced RF mixer using breadboarded FETs and carefully chosen bias voltages. The two oscillators convert noise into AC signals through a high Q positive feedback loop. The mixer multiplies two differential signals together, generating a frequency modulated signal. Note that we utilize current mirrors in order to increase the stability of our circuitry, and that no additional low-pass filtering is required on the output. Our circuit was able to reliably mix RF signals in the 100kHz to 10mHz range.
+                            p
+                                | For more detail, see 
+                                a(href='documents/ECE3150FinalProjectReport.pdf') the final report.
+                        .flex-shrink-0
+                            span.text-primary Spring 2018
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between
+                        .flex-grow-1
+                            h3.mb-0 Snake Game
+                            .subheading.mb-3 ECE 3140
+                            p
+                                | This project, completed with a partner, implements the classic Nokia phone game SNAKE using the FRDM K64F board and an Adafruit LED matrix. Users can play the game SNAKE on a two-dimensional LED matrix. The snake moves forward approximately 10 times per second and in a forward direction unless the user dictates it to turn left or right. One food item is on the board at all times and the snake can eat the food and increase in length if it collides into it. The goal of this game is to get to the snake to the longest length possible without colliding into itself or the border of the board.
+                            p
+                                | As I was working on this project, I also documented using I2C on the FRDM-K64F board, as well as details on the specifics of the Adafruit IS31FL3731, which were immediately utilized by my classmates.
+                            p
+                                a(href='https://youtu.be/1BJK5f2GkNs') Here
+                                |  is a video of the result, minus the final feature of being able to select your speed. For a more in-depth documentation, check out 
+                                a(href='documents/ECE3140FinalProjectConfluenceWriteup.pdf') this document
+                                | . Code can be found 
+                                a(href='https://github.com/mrong98/SNAKE') here.
+                        .flex-shrink-0
+                            span.text-primary Spring 2018
+
+            hr.m-0
+
+            // Experience
+            section#experience.resume-section
+                .resume-section-content
+                    h2.mb-5 Experience
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Software Engineering Co-op
+                            .subheading.mb-3 Alarm.com
+                            p
+                                | I worked at Alarm.com for two terms. In my first term, I implemented a new feature for home light automation, taking it from the ideation stages to beta. This included working with a proprietary assembly language and developing web pages and backend services. I also wrote automated tests for the rules to automate the lighting and thermostat integrations Alarm.com offers.
+                            p
+                                | In my second term, I have been working on integrations with new temperature sensors, working in greater depth with the automation rules code and designing the interactions needed to properly recognize and support the sensor readings.
+                        .flex-shrink-0
+                            span.text-primary June 2018 - August 2018
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Electrical Member
+                            .subheading.mb-3 Cornell University Autonomous Underwater Vehicle
+                            p
+                                | As part of team entirely composed of undergraduate students, I designed, populated, and programmed two separate printed circuit boards and am currently in the process of producing a third. Design concerns include selecting more reliable components to minimize passive power draw, decreasing the size profile of the board, and working with mechanical engineers to improve heat dissipation around critical components. All projects go through multiple stages of review and a revision process.
+                            p
+                                | CUAUV is an official Cornell University engineering project team and achieved a 1st place finish in 2017 and top 5 finish in 2018 out of approximately 45 international teams at the International RoboSub Competition in San Diego, California. More information can be found on 
+                                a(href='http://cuauv.org') our website
+                                | .
+                        .flex-shrink-0
+                            span.text-primary June 2017 - August 2017
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Software Intern
+                            .subheading.mb-3 Johns Hopkins University Applied Physics Laboratory
+                            p
+                                | Trained and tested convolutional neural networks to perform single image super-resolution tasks in conjunction with deblurring. Networks were built in TensorFlow and MATLAB and compared with current image super-resolution and segmentation algorithms.
+                        .flex-shrink-0
+                            span.text-primary June 2017 - August 2017
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between
+                        .flex-grow-1
+                            h3.mb-0 Teaching Assistant
+                            .subheading.mb-3 Cornell University
+                            p
+                                i Digital Logic and Computer Organization
+                                |  (ECE 2300 - Spring 2018, Fall 2018)
+                            p
+                                | In addition to holding office hours and grading student work, I organize and hold lab sessions to give students hands-on experience with logic gates, Verilog, and FPGAs. I also assisted the professor in developing new course content.
+                            p
+                                i Discrete Structures
+                                |  (CS 2800 - Fall 2017)
+                            p
+                                | My responsibilities included holding office hours, responding to student questions online, and grading homework and exams. This course, focused on the mathematics behind computing, also has a heavy emphasis on formal proofs.
+                        .flex-shrink-0
+                            span.text-primary August 2017 - Present
+
+            hr.m-0
+
+            // Education
+            section#education.resume-section
+                .resume-section-content
+                    h2.mb-5 Education
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between.mb-5
+                        .flex-grow-1
+                            h3.mb-0 Cornell University
+                            .subheading.mb-3 Bachelor of Science
+                            div Electrical and Computer Engineering
+                            div On track for Computer Science minor and Dyson Business Minor for Engineers
+                            div Co-President of the Cornell student chapter of the Institute of Electrical and Electronics Engineers
+                            p GPA: 4.14/4.0
+                        .flex-shrink-0
+                            span.text-primary August 2016 - May 2020
+
+                    .d-flex.flex-column.flex-md-row.justify-content-between
+                        .flex-grow-1
+                            h3.mb-0 Richard Montgomery High School
+                            .subheading.mb-3 International Baccalaureate Magnet Program
+                            p GPA: 3.99/4.0
+                        .flex-shrink-0
+                            span.text-primary August 2012 - June 2016
+
+            hr.m-0
+
+            // Skills
+            section#skills.resume-section
+                .resume-section-content
+                    h2.mb-5 Skills
+
+                    .subheading.mb-3 Programming Languages &amp; Tools
+                    ul.list-inline.dev-icons.mb-0
+                        li.list-inline-item C#
+                        li.list-inline-item Java
+                        li.list-inline-item C
+                        li.list-inline-item Python
+                    ul.list-inline.dev-icons.mb-0
+                        li.list-inline-item MATLAB
+                        li.list-inline-item LabVIEW
+                    ul.list-inline.dev-icons.mb-0
+                        li.list-inline-item Verilog
+                        li.list-inline-item KiCAD
+                    ul.list-inline.dev-icons.mb-0
+                        li.list-inline-item SQL Server
+
+                    .subheading.mb-3 Other Skills
+                    ul.list-inline.dev-icons-small
+                        li.list-inline-item ModelSim
+                        li.list-inline-item Quartus
+                        li.list-inline-item Visual Studio
+                        li.list-no-bullet Oscilloscope
+                        li.list-no-bullet Soldering
+                        li.list-no-bullet
+                            svg.icon-svg(xmlns='http://www.w3.org/2000/svg', viewBox='0 0 448 512', aria-hidden='true', focusable='false', fill='currentColor')
+                                path(d='M140.1 348.5c12.1 0 29.5 2.1 29.5 17.9 0 15.5-13.9 18.8-27 18.8-12.3 0-30.9-2-30.9-18s15.7-18.7 28.4-18.7zm-24.7-116.6c0 14.8 6.6 24.1 22.3 24.1 15.5 0 21.2-10 21.2-24.5.1-34.4-43.5-34.8-43.5.4zM448 80v352c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V80c0-26.5 21.5-48 48-48h352c26.5 0 48 21.5 48 48zm-241 93.7c-12.3 4.8-25.5 8.4-38.9 8.4-38.5-22.1-90.7.9-90.7 49.5 0 18 11.6 42.9 29.6 48.9v.7c-13.4 5.9-17.1 36.1.7 47v.7c-19.5 6.4-32.3 18.8-32.3 40.2 0 36.8 34.8 47 65.4 47 37.1 0 64.8-13.4 64.8-54.3 0-50.4-72.1-31.8-72.1-59.1 0-9.6 5.2-13.4 14.1-15.2 29.6-5.5 48.2-28.6 48.2-58.7 0-5.2-1.1-10.2-2.9-15 4.8-1.1 9.5-2.3 14.1-3.9v-36.2zm56.8 1.8h-39.6c1.3 10.6 1.1 142.6 0 155.5h39.6c-1.1-12.8-1.2-145.1 0-155.5zm4.5-53.3c0-13.4-10-26.2-24.1-26.2-14.3 0-24.6 12.5-24.6 26.2 0 13.6 10.5 25.9 24.6 25.9 13.7 0 24.1-12.5 24.1-25.9zm104.3 53.3h-36.4c0-9.8-.4-19.6 1.1-29.5h-40.5c1.3 7.3 1.1 13.6 1.1 29.5h-17.1v33.9c11.9-1.9 12.1-.7 17.1-.7v.7h-.4v62.7c0 31.1 4.5 61.2 42.7 61.2 10.7 0 23-1.8 32.5-7v-35c-5.7 3.9-13.9 5.9-20.9 5.9-13.2 0-15.5-12.9-15.5-23.4v-65.2c22.7 0 36.4.7 36.4.7v-33.8z')
+                            |  + SVN
+
+            hr.m-0
+
+            // Interests
+            section#interests.resume-section
+                .resume-section-content
+                    h2.mb-5 Interests
+                    p
+                        | Apart from being an electrical and computer engineer, I am also an avid math nerd, Taylor Swift fan, follower of the professional League of Legends scene, and occasional indoor rock climber. During the warmer months, you may also find me hiking in and around Ithaca.
+                    p.mb-0
+                        | In my free time, I also track the latest developments in the mobile technology world.
+
+        // Bootstrap core JS
+        script(src='js/bootstrap.bundle.min.js')
+
+        // Core theme JS
+        script(src='js/scripts.js')

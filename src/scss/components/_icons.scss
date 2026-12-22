@@ -1,0 +1,65 @@
+// 
+// Icons
+// 
+
+// Styling for the rounded social media links
+
+.social-icons {
+    .social-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 3.5rem;
+        width: 3.5rem;
+        background-color: $gray-700;
+        color: $white;
+        border-radius: 100%;
+        font-size: 1.5rem;
+        margin-right: 1.5rem;
+
+        &:last-child {
+            margin-right: 0;
+        }
+
+        &:hover {
+            background-color: $primary;
+        }
+    }
+}
+
+// Styling for the development technology icons
+.dev-icons {
+    font-size: 2rem;
+}
+
+.dev-icons-small {
+    font-size: 1.5rem;
+}
+
+.dev-icons,
+.dev-icons-small {
+    .list-inline-item,
+    .list-no-bullet {
+        &:hover {
+            color: $primary;
+        }
+    }
+}
+
+.list-no-bullet {
+    list-style: none;
+}
+
+.icon-svg {
+    display: inline-block;
+    height: 1em;
+    width: auto;
+    overflow: visible;
+    vertical-align: -0.125em;
+    fill: currentColor;
+}
+
+.social-icons .social-icon .icon-svg {
+    display: block;
+    vertical-align: 0;
+}
